@@ -17,9 +17,9 @@
 
 ## Из чего состоит бот
 
-- [<kbd>bot.py</kbd>](bot.py) запускает aiogram и подключает базу данных.
-- [<kbd>handlers.py</kbd>](handlers.py) обрабатывает сообщения и передаёт текст в Googletrans.
-- [<kbd>database.py</kbd>](database.py) работает с MySQL через aiomysql.
+- [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-bot-py-9fb5.svg" alt="bot.py" align="middle">](bot.py) запускает aiogram и подключает базу данных.
+- [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-handlers-py-0c23.svg" alt="handlers.py" align="middle">](handlers.py) обрабатывает сообщения и передаёт текст в Googletrans.
+- [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-database-py-b492.svg" alt="database.py" align="middle">](database.py) работает с MySQL через aiomysql.
 
 ## Зависимости
 
@@ -29,4 +29,4 @@ python -m pip install aiogram aiomysql googletrans==4.0.0-rc1 gtts ping3 request
 
 Для запуска также нужны настройки Telegram и MySQL.
 
-[<kbd>Канал автора</kbd>](https://t.me/naumov_glav)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-kanal-avtora-7134.svg" alt="Канал автора" align="middle">](https://t.me/naumov_glav)
