@@ -17,9 +17,9 @@
 
 ## Из чего состоит бот
 
-- [bot.py](bot.py) запускает aiogram и подключает базу данных.
-- [handlers.py](handlers.py) обрабатывает сообщения и передаёт текст в Googletrans.
-- [database.py](database.py) работает с MySQL через aiomysql.
+- [<kbd>bot.py</kbd>](bot.py) запускает aiogram и подключает базу данных.
+- [<kbd>handlers.py</kbd>](handlers.py) обрабатывает сообщения и передаёт текст в Googletrans.
+- [<kbd>database.py</kbd>](database.py) работает с MySQL через aiomysql.
 
 ## Зависимости
 
@@ -29,4 +29,4 @@ python -m pip install aiogram aiomysql googletrans==4.0.0-rc1 gtts ping3 request
 
 Для запуска также нужны настройки Telegram и MySQL.
 
-[Канал автора](https://t.me/naumov_glav)
+[<kbd>Канал автора</kbd>](https://t.me/naumov_glav)
