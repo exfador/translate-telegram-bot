@@ -1,5 +1,3 @@
-![Переводчик для Telegram](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-translate-telegram-bot.png)
-
 # Перевод сообщений в Telegram
 
 Выберите язык в меню и отправьте текст. Бот определит язык оригинала и пришлёт перевод в тот же чат. Для каждого пользователя хранится свой язык перевода.
